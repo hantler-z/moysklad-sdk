@@ -28,7 +28,7 @@
 ### <a id="remap-api__install">Установка / .NET CLI</a>
 
 ```
-dotnet add package Confiti.MoySklad.Remap.Sdk
+dotnet add package Hantler.MoySklad.Remap.Sdk
 ```
 
 ### <a id="remap-api__quick-start">Быстрый старт</a>

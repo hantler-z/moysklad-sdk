@@ -1,4 +1,4 @@
-using System.Runtime.Serialization;
+﻿using System.Runtime.Serialization;
 
 namespace Confiti.MoySklad.Remap.Entities
 {
@@ -42,6 +42,12 @@ namespace Confiti.MoySklad.Remap.Entities
         /// </summary>
         [EnumMember(Value = "DIRECT_SALES")]
         DirectSales,
+
+        /// <summary>
+        /// Retail sales channel.
+        /// </summary>
+        [EnumMember(Value = "RETAIL_SALES")]
+        RetailSales,
 
         /// <summary>
         /// Other sale channel.
