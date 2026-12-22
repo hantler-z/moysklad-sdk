@@ -39,6 +39,13 @@ namespace Confiti.MoySklad.Remap.Entities
         public AttributeValue[] Attributes { get; set; }
 
         /// <summary>
+        /// Gets or sets the files.
+        /// </summary>
+        [EmptyObjectValue]
+        [JsonProperty(NullValueHandling = NullValueHandling.Include, DefaultValueHandling = DefaultValueHandling.Ignore)]
+        public PagedEntities<File> Files { get; set; } = new PagedEntities<File>();
+
+        /// <summary>
         /// Gets or sets the contract.
         /// </summary>
         /// <value>The contract.</value>

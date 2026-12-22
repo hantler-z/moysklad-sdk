@@ -19,6 +19,13 @@ namespace Confiti.MoySklad.Remap.Queries
         public Contract Contract { get; set; }
 
         /// <summary>
+        /// Gets or sets the files.
+        /// </summary>
+        [AllowExpand]
+        [Parameter("files")]
+        public PagedEntities<File> Files { get; set; }
+
+        /// <summary>
         /// Gets or sets the positions.
         /// Note: 'expand' is allowed.
         /// </summary>
